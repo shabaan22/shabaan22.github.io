@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Shabaan | Mechanical &amp; Aerospace Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e7f2ef;--ink:#0f1d1b;--mute:#4c625e;--line:#c5dcd6;--hot:#17705f;--card:#fff;--on:#fff;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1a18;--ink:#e5f3ef;--mute:#9dbab3;--line:#28443e;--hot:#5fd0b5;--card:#142825;--on:#08201b;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 "DM Sans",system-ui,sans-serif}
+.w{max-width:1100px;margin:auto;padding:0 24px}
+h1,h2,nav{font-family:"DM Sans",system-ui,sans-serif;font-weight:700}
+nav{display:flex;flex-wrap:wrap;gap:20px;padding-top:20px;font-size:.7rem}
+a{color:var(--hot)}
+header{padding:64px 0 32px}
+h1{font-size:clamp(2rem,8vw,4.2rem);line-height:1.15;margin:0 0 16px}
+header p{max-width:60ch}
+svg{width:100%;fill:none;stroke:var(--ink);stroke-width:1.5}
+section{display:grid;grid-template-columns:220px 1fr;gap:24px;border-top:1px solid var(--line);padding:40px 0}
+h2{font-size:.95rem;margin:4px 0}
+h3{margin:0;font-size:1.15rem}
+article{margin-bottom:28px}
+article p,ul{margin:4px 0}
+small{color:var(--mute);font-size:.95rem}
+ul{padding-left:18px}
+footer{border-top:1px solid var(--line);padding:32px 0;overflow-wrap:anywhere}
+@media(max-width:640px){section{grid-template-columns:1fr}}
+nav{align-items:center;font-size:.95rem}
+nav b{margin-right:auto;font-size:1.3rem}
+nav a{text-decoration:none;color:var(--mute)}
+.btn,nav a.btn{display:inline-block;background:var(--hot);color:var(--on);padding:10px 24px;border-radius:99px;text-decoration:none;font-weight:700}
+header{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+h1{font-size:clamp(2.4rem,5.5vw,4rem);letter-spacing:-.02em}
+h1 em{display:block;font-family:"Playfair Display",Georgia,serif;color:var(--hot)}
+.win{position:relative;background:var(--card);border-radius:20px;padding:24px;box-shadow:0 24px 50px #0b3a3020;animation:f 5s ease-in-out infinite}
+.win svg{stroke:var(--hot)}
+.chip{position:absolute;background:var(--hot);color:var(--on);padding:8px 16px;border-radius:14px;font-weight:700;right:-8px;top:-20px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{background:var(--bg);padding:6px 14px;border-radius:10px;font-size:.9rem}
+@keyframes f{50%{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){.win{animation:none}}
+@media(max-width:760px){header{grid-template-columns:1fr}}
+#map .leaflet-tile-pane .leaflet-layer:first-child{filter:invert(1) hue-rotate(180deg) brightness(.9)}
+</style>
+</head>
+<body>
+<div class="w">
+<nav><b>shabaan</b><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a class="btn" href="#contact">Get in touch</a></nav>
+<header>
+<div>
+<h1>Engineering ideas, <em>ready for flight.</em></h1>
+<p>I’m Md Shabaan, a mechanical engineering student at MITS working on UAV design, CAD and additive manufacturing.</p>
+<a class="btn" href="#projects">See my projects</a> <button class="btn" id="go" style="border:0;cursor:pointer;font:700 1em inherit">Shabaan Scouting</button>
+</div>
+<div class="win">
+<div class="chip">IEEE AESS member</div>
+<h3>On the drawing board</h3>
+<svg viewBox="0 0 800 190" role="img" aria-label="Flying wing top view"><path stroke-width="4" d="M400 15L760 140L720 160L510 130L400 172L290 130L80 160L40 140Z"/></svg>
+<div class="tags"><span>Fusion 360</span><span>Ansys Fluent</span><span>3D printing</span><span>UAV structures</span></div>
+</div>
+</header>
+<div id="scout" hidden><h2>Shabaan Scouting</h2><p id="info">Live ISS position and past-day earthquakes (M2.5+).</p><p><a class="btn" href="https://osirisai.live/?layers=maritime,satellites,cctv,cctv_previews,live_news,earthquakes,global_incidents,day_night,cables,sdk_sea,sdk_air,sdk_naval,wind_controls,rain_controls" target="_blank" rel="noopener">Open full globe ↗</a> <small>Powered by OSIRIS by simplifaisoul (MIT)</small></p><p><a class="btn" href="https://akashic.cavira.app" target="_blank" rel="noopener">Open Akashic ↗</a> <small>Akashic by CaviraOSS (AGPL-3.0)</small></p><div id="map" style="height:440px;border-radius:20px;margin-bottom:32px"></div></div>
+<main>
+<section id="about"><h2>About</h2><div>
+<p>I explore aircraft structures, lightweight design, CAD modelling and hands-on prototyping, with interests spanning hydrodynamics, propulsion and nuclear engineering.</p>
+<p><strong>B.Tech, Mechanical Engineering</strong><br>Muthoot Institute of Technology and Science, Kochi<br><small>2025 to present</small></p>
+</div></section>
+<section id="projects"><h2>Projects and experience</h2><div>
+<article><h3>Engineering Intern</h3><small>Brahmastra Aerospace &amp; Defence Pvt. Ltd.</small><p>Training exposure to UAV aerodynamics, hybrid propulsion, composite structures and aerospace engineering concepts.</p></article>
+<article><h3>Underwater vehicle design</h3><small>Indian Navy Naval Innovathon</small><p>Contributed to mechanical design and architecture of a torpedo-class vehicle, with physical builds alongside CAD work.</p></article>
+<article><h3>Additive manufacturing and UAV prototyping</h3><p>Lightweight drone structures through CAD, 3D printing, rapid prototyping and mechanical assembly.</p></article>
+<article><h3>Aerospace and innovation challenges</h3><ul><li>Aero India and Indian Air Force Dronathon</li><li>ISRO Hack to Skill</li><li>DRDO Dare to Dream</li><li>Smart India Hackathon</li></ul></article>
+</div></section>
+<section><h2>Engagement</h2><div>
+<p>Member, IEEE Aerospace and Electronic Systems Society. Attended Radar and Sonar School.</p>
+<p>Attended the Indian Army Chanakya Defence Dialogue.</p>
+</div></section>
+<section id="skills"><h2>Skills</h2><ul>
+<li><strong>Mechanical:</strong> CAD, mechanical design, rapid prototyping, additive manufacturing</li>
+<li><strong>Interests:</strong> vehicle design, UAV structures, hydrodynamics, aerospace systems</li>
+<li><strong>Tools:</strong> Fusion 360, PrusaSlicer, Bambu Studio, Ansys Fluent</li>
+</ul></section>
+</main>
+<footer id="contact">
+<a href="mailto:mohd2007shabaan@gmail.com">mohd2007shabaan@gmail.com</a><br>
+<a href="https://www.linkedin.com/in/mohd-shabaan-200171355/">LinkedIn</a>
+</footer>
+</div>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+let map;
+go.onclick=()=>{scout.hidden=false;scout.scrollIntoView();if(map)return;
+map=L.map('map').setView([15,76],2);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors'}).addTo(map);
+fetch('https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson').then(r=>r.json()).then(d=>d.features.forEach(f=>{const [x,y]=f.geometry.coordinates,t=document.createElement('span');t.textContent='M'+f.properties.mag+' '+f.properties.place;
+L.circleMarker([y,x],{radius:f.properties.mag*2,color:'#d9480f'}).bindPopup(t).addTo(map)})).catch(()=>info.textContent='Earthquake feed unavailable.');
+const iss=L.marker([0,0]).bindTooltip('ISS',{permanent:true});
+const track=()=>fetch('https://api.wheretheiss.at/v1/satellites/25544').then(r=>r.json()).then(d=>iss.setLatLng([d.latitude,d.longitude]).addTo(map)).catch(()=>{});
+track();setInterval(track,5000);
+const layers=L.control.layers(null,{'Sea marks':L.tileLayer('https://tiles.openseamap.org/seamark/{z}/{x}/{y}.png',{attribution:'© OpenSeaMap'})},{collapsed:false}).addTo(map);
+fetch('https://api.rainviewer.com/public/weather-maps.json').then(r=>r.json()).then(d=>layers.addOverlay(L.tileLayer(d.host+d.radar.past.at(-1).path+'/256/{z}/{x}/{y}/2/1_1.png',{maxNativeZoom:7,opacity:.7,attribution:'RainViewer'}),'Rain radar')).catch(()=>{})};
+</script>
+</body>
+</html>
